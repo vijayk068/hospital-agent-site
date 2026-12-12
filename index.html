@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospital Agent – appointment booking software</title>
+<meta name="description" content="Software that takes hospital appointment requests by chat and sends WhatsApp confirmations. Currently in testing.">
+<style>
+:root{--ink:#14302d;--soft:#4d6663;--line:#d3e0de;--brand:#0b6b61;--bg:#f6faf9}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+header,main,footer{max-width:720px;margin:0 auto;padding:0 20px}
+header{padding-top:56px;padding-bottom:24px}
+h1{font-size:clamp(2rem,6vw,2.8rem);line-height:1.15;margin:0 0 14px}
+h2{font-size:1.35rem;margin:40px 0 10px}
+header p{font-size:1.15rem;color:var(--soft);margin:0}
+.note{border:1px solid var(--line);background:#fff;border-radius:10px;padding:14px 18px;margin:8px 0}
+li{margin:6px 0}
+a{color:var(--brand)}
+footer{margin-top:48px;padding-top:18px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
+</style>
+</head>
+<body>
+<header>
+<h1>Hospital Agent</h1>
+<p>Appointment booking software for hospitals, built by Vijay, an independent developer in India.</p>
+</header>
+<main>
+<p class="note"><strong>In testing.</strong> This is a software project, not a hospital. It does not provide medical care and does not take real patient bookings yet. In a medical emergency in India, call 112 or 108.</p>
+
+<h2>How it works</h2>
+<ol>
+<li>A patient asks for an appointment in the app, in English, Marathi or Hindi.</li>
+<li>The assistant shows free times and sends the request to the hospital.</li>
+<li>Hospital staff accept or decline it on their dashboard.</li>
+<li>The patient gets the answer on WhatsApp.</li>
+</ol>
+
+<h2>WhatsApp messages</h2>
+<p>We send messages only about an appointment the person asked for: that it is confirmed, or that the time is not available. We do not send advertising.</p>
+
+<h2 id="privacy">Privacy</h2>
+<ul>
+<li><strong>What is stored:</strong> chat messages, patient name, phone number, the appointment time and the reason for the visit, if given.</li>
+<li><strong>Why:</strong> to handle the appointment request and send the answer.</li>
+<li><strong>Who processes it:</strong> chat text is sent to an AI service (NVIDIA) to write replies, and confirmations are sent through WhatsApp (Meta).</li>
+<li><strong>During testing:</strong> please do not enter real medical information.</li>
+</ul>
+</main>
+<footer>Hospital Agent · built by Vijay · India</footer>
+</body>
+</html>
